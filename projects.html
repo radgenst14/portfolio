@@ -51,7 +51,31 @@
 	</div>
 
 	<h3><em>Shared Document Management System</em></h3>
-	<p></p>
+	<p>During the later stages of my college career I wanted to further develop my skills with SQL and microservice architectures so I created a document management system. I decided on this project as it addresses several key skills that I view as important within the software world: SQL querying, database management, defining functional and effecient entity relationships, and domain driven service architecture.</p>
+	<p>In addition to covering key architectural concepts, this project increased my familiarity with user management systems, authentication and tokens, and inter-service communication via API. JWT were utilized for session authentication. Services consisted of User Management, Document Management, and Logging. As evident from the portfolio so far, I am no UI professional so the project was scope consisted of these microservices being provided within a Flask backend. I was tempted to embed the functionality within the portfolio here, but as I am using a free static github page to limit costs I cannot.</p>
+	<p>Services...</p>
+
+	<div style="display: flex; gap: 2rem; align-items: flex-start; width: calc(122% - 3rem);"">
+		<dl style="flex: 1; margin: 0;">
+			<dt><em>User Management</em></dt>
+				<dd>Handled user creation, user login, and authentication requests.</dd>
+				<dd>Implemented user groups, providing discretionary and relationship-based access control.</dd>
+				<dd>Provided internal APIs for data acquisition and request validation.</dd>
+
+			<dt style="margin-top: 0.5rem;"><em>Document Management</em></dt>
+				<dd>Handled file creation, editing, and searching.</dd>
+				<dd>Validated document authorization with user management APIs.</dd>
+
+			<dt style="margin-top: 0.5rem;"><em>Logging</em></dt>
+				<dd>Tracked document history and user changes.</dd>
+				<dd>Implemented internal APIs to provision the logging key events.</dd>
+				<dd>Provided checksumed "paper trail" for audit events.</dd>
+		</dl>
+
+		<object data="erd.pdf" type="application/pdf" style="flex: 1; height: 350px;">
+			<p>Can't display the PDF here. <a href="erd.pdf">Download it instead.</a></p>
+		</object>
+	</div>
 
 
 	<h3><em>Home Server</em></h3>

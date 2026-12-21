@@ -8,7 +8,7 @@
 
 	<style>
 		h3 { margin-top: 2rem; }
-		dd { margin-top: 0.25rem;}
+		dd { margin-top: 0.25rem; display: list-item; list-style-type: disc; }	
 	</style>
 </head>
 
@@ -40,7 +40,7 @@
 	<a href="srs.pdf">SRS PDF</a>
 	<a href="https://hfds-demonstrator.vercel.app/#18" style="margin-left: 0.5rem;">Prototype Website</a>
 
-	<div style="display: flex; gap: 1rem; width: calc(122% - 3rem);">
+	<div style="display: flex; gap: 1rem; width: calc(122% - 3rem); padding-top: 1.25rem;">
 		<object data="srs.pdf" type="application/pdf" style="flex: 1; height: 600px;">
 			<p>Can't display the PDF here. <a href="srs.pdf">Download it instead.</a></p>
 		</object>
@@ -79,5 +79,29 @@
 
 
 	<h3><em>Home Server</em></h3>
+	<p>I found myself with some extra time during my Junior year of college, and wanting to use it wisely I attempted to find a project to work on that incorporated some of the computer science concepts I was less familiar with. This led me to building my won homelab. I found this project really interesting and beneficial as it was probably the project that helped me develop the most intuition around the idea of computation and networking.</p>
+	<p>Working on a homelab forced me to understand not only what my hardware was doing, but how the computer science stack interacts from network to application. Booting up a server with no experience, loading in Proxmox and struggling through Linux commands with only curiosity and a dream was one of the most fun things I have had the pleasure of working on. I implemented my own p2p private mesh with Tailscale, ran a VM with Nextcloud for cloud storage, utilized the metric tool Grafana to keep tabs on my server, and set up a high compute dev enviornment, to name a few of the many side projects this homelab has enabled me to explore.</p>
+
+	<div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+		<div>
+			<img src="homelab.jpg" alt="Personal homelab image" style="height: 400px; clip-path: inset(0% 0 30% 0); margin-bottom: -120px; display: block;">
+		</div>
+		<dl>
+			<dt style="margin-top: -1.25rem;"><em>Networking</em></dt>
+			<dd>Implemented a hybrid edge network: a public-facing VPS in front of a self-hosted Headscale (Tailscale-compatible) mesh.</dd>	
+			<dd>Managed DNS records for public services and internal mesh hostnames.</dd>
+
+			<dt style="margin-top: 0.5rem;"><em>Systems Administration</em></dt>
+			<dd>Hosted a Proxmox hypervisor to deploy and manage virtual enviornments.</dd>
+			<dd>Managed ZFS storage for data redundancy.</dd>
+			<dd>Monitored host and VM health with Grafana, provisioning resources based on load.</dd>	
+
+			<dt style="margin-top: 0.5rem;"><em>Self-Hosted Services</em></dt>
+			<dd>Ran Nextcloud for personal cloud storage, plus a mail server and game servers.</dd>
+			<dd>Hosted a modded Minecraft server for up to 20 concurrent players.</dd>
+			<dd>Provisioned a VM running the SEED Internet Emulator for network security coursework.</dd>
+			<dd>Built a 16-vCPU / 48 GB development VM for databases, Git hosting, and client-server projects.</dd>
+		</dl>
+	</div>
 </body>
 </html>
